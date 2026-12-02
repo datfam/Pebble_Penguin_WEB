@@ -42,3 +42,17 @@ Mở http://localhost:8080.
 - `hero-island` và `og.png`: dựng từ `ArtSource/onboarding/title_a_home.svg` (cảnh tiêu đề đã duyệt), cắt phần đảo + Pip,
   làm mờ mép vào màu biển đêm `#1D2B4A`. Chữ trên `og.png` dùng font SF Pro Rounded.
 - Chỉ dùng tranh Pip mới đã duyệt trong app; không vẽ Pip khác.
+
+## Nối tên miền pebblepenguin.xyz (Namecheap → Advanced DNS)
+
+GitHub Pages đã bật (nhánh `main`, thư mục gốc) và đã nhận tên miền từ file `CNAME`. Ở Namecheap, xoá bản ghi parking rồi thêm:
+
+| Type | Host | Value |
+|---|---|---|
+| A | @ | 185.199.108.153 |
+| A | @ | 185.199.109.153 |
+| A | @ | 185.199.110.153 |
+| A | @ | 185.199.111.153 |
+| CNAME | www | datfam.github.io. |
+
+Sau khi DNS chạy (vài phút đến vài giờ): repo → Settings → Pages → tick **Enforce HTTPS**.
